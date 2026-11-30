@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pop Culture Fantasy League 2027</title>
+<meta name="description" content="Draft your predictions for 2027 across seven pop culture categories. $25 per team. Snake draft on Zoom.">
+<meta property="og:title" content="Pop Culture Fantasy League 2027">
+<meta property="og:description" content="Seven picks. One year of pop culture.">
+<meta property="og:image" content="assets/og.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rokkitt:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo-800.png" alt="" width="48" height="48">Pop Culture Fantasy League</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#rules">Rules</a>
+      <a href="#categories">Categories</a>
+      <a href="#draft">Draft</a>
+      <a href="#enter">Enter</a>
+      <a href="#standings">Standings</a>
+      <a href="#picks">Picks</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Seven picks. One year of <span>pop culture.</span></h1>
+      <p class="lede">Draft your predictions for 2027, then see who the year proves right.</p>
+      <div class="cta">
+        <a class="btn" href="#enter">Enter your team</a>
+        <a class="btn alt" href="#rules">Read the rules</a>
+      </div>
+      <ul class="facts">
+        <li><b>$25</b> per team</li>
+        <li><b>7</b> categories</li>
+        <li>Snake draft on Zoom</li>
+        <li id="factDraft">Draft: December 2026</li>
+      </ul>
+    </div>
+    <img class="logo" src="assets/logo-800.png" alt="Pop Culture Fantasy League, established 2027" width="800" height="800">
+  </div>
+</section>
+
+<section class="block" id="rules">
+  <div class="wrap split">
+    <div class="intro">
+      <h2>How it works</h2>
+      <p>One pick in each of seven categories. Every pick is a prediction for 2027, and every correct prediction is worth one point.</p>
+    </div>
+    <ol class="rules">
+      <li><h3>Teams</h3><p>Play solo or bring a crew. Each team needs player names, a team name, and a contact email.</p></li>
+      <li><h3>The 2027 window</h3><p>Predictions must come true between midnight on January 1, 2027 and 11:59 PM on December 31, 2027. The draft happens in December 2026.</p></li>
+      <li><h3>Verified only</h3><p>Results must be covered by a national journalistic publication. Online rumors, social media chatter and unconfirmed reports do not count.</p></li>
+      <li><h3>Nothing old</h3><p>A prediction has to be fresh for 2027. If it was already announced, filed or confirmed in 2026, it cannot score. A baby predicted for 2027 will not count if the pregnancy was confirmed in 2026.</p></li>
+      <li><h3>Every pick is unique</h3><p>No two picks can match, whether from the same team or different teams. Once a movie, artist, celebrity prediction or any other pick is taken, it is gone. Wildcard picks can overlap another category but cannot duplicate an existing pick.</p></li>
+      <li><h3>Scoring</h3><p>Hannah keeps score and updates the spreadsheet whenever a prediction comes true. Box office and Spotify Wrapped are not final until the end of the year, so those two picks are scored then.</p></li>
+      <li><h3>Tiebreakers</h3><p>If teams finish tied, the team whose movie pick grossed more wins. If still tied, the team whose artist pick ranked higher on Spotify Wrapped wins. If it is still tied, the tie stands.</p></li>
+      <li><h3>Prize</h3><p id="prizeLine">To be announced.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="categories">
+  <div class="wrap split">
+    <div class="intro">
+      <h2>The seven categories</h2>
+      <p>Each team makes exactly one pick per category. When it is your turn in the draft, choose any category you have not filled yet.</p>
+    </div>
+    <ol class="cats">
+      <li class="cat"><span class="badge" style="background:var(--magenta)">1</span><div><h3>That's So Random!</h3><p>Before the draft, each team submits 1 to 3 A-list celebrity names that everyone should know. At the start of the draft, every team is randomly assigned one celebrity from the list and must make a prediction about that celebrity.</p></div><span class="pt">1 pt</span></li>
+      <li class="cat"><span class="badge" style="background:var(--cyan)">2</span><div><h3>Celebrity Canoodling</h3><p>Predict a celebrity relationship event in 2027: a new confirmed relationship, an engagement or marriage, a breakup or divorce, a pregnancy or birth.</p><p class="note">Must be new in 2027 and officially confirmed. No rumors.</p></div><span class="pt">1 pt</span></li>
+      <li class="cat"><span class="badge" style="background:var(--gold)">3</span><div><h3>I've Got That (Box Office) Mojo</h3><p>Draft a single movie. If it finishes in the top 10 of 2027 US domestic box office gross, you score.</p><p class="note">Only 2027 earnings count. The movie does not have to be a 2027 release: re-releases and special editions qualify.</p></div><span class="pt">1 pt</span></li>
+      <li class="cat"><span class="badge" style="background:var(--coral)">4</span><div><h3>Music to My Ears</h3><p>Draft a recording artist, solo or group. If they land in the top 10 most-listened artists worldwide on Spotify Wrapped, you score.</p><p class="note">No new release needed. Any artist in the year-end top 10 qualifies.</p></div><span class="pt">1 pt</span></li>
+      <li class="cat"><span class="badge" style="background:var(--magenta)">5</span><div><h3>Awardz Szn</h3><p>Predict an award winner in 2027. Any official award counts, as long as it comes from an official, verified sanctioning body: the Academy Awards, Grammys, Tonys, a league MVP, the National Book Award, the Nobel Peace Prize, the Razzies, and so on.</p></div><span class="pt">1 pt</span></li>
+      <li class="cat"><span class="badge" style="background:var(--cyan)">6</span><div><h3>Sports!</h3><p>Predict anything in sports, amateur or professional: an athlete, a team, a league, an event. Outcomes and yearly recognitions both work.</p><p class="note">Annual awards only, no player-of-the-week. Picks must be positive: you can say who will win, not who will not.</p></div><span class="pt">1 pt</span></li>
+      <li class="cat"><span class="badge" style="background:var(--gold)">7</span><div><h3>Wildcard</h3><p>Predict whatever you want. It can sit inside one of the other six categories or cover something the pool does not. It must happen in 2027 and be verified.</p></div><span class="pt">1 pt</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="draft">
+  <div class="wrap split">
+    <div class="intro">
+      <h2>The draft</h2>
+      <p>Live on Zoom, with the date set to work for every team.</p>
+    </div>
+    <div>
+      <p style="margin:0 0 14px">The order is chosen at random, then runs as a snake: the order reverses every round, so whoever picks first in round one picks last in round two. There are seven rounds, one per category.</p>
+      <p style="margin:0">On your turn, pick any category you have not filled and make your pick. Once it is made, nobody else can use it.</p>
+      <div class="snake" aria-label="Snake order example with four teams">
+        <table>
+          <thead><tr><th></th><th>Team A</th><th></th><th>Team B</th><th></th><th>Team C</th><th></th><th>Team D</th></tr></thead>
+          <tbody>
+            <tr><td class="r">Round 1</td><td class="p">1</td><td class="arrow">&rarr;</td><td class="p">2</td><td class="arrow">&rarr;</td><td class="p">3</td><td class="arrow">&rarr;</td><td class="p">4</td></tr>
+            <tr><td class="r">Round 2</td><td class="p">8</td><td class="arrow">&larr;</td><td class="p">7</td><td class="arrow">&larr;</td><td class="p">6</td><td class="arrow">&larr;</td><td class="p">5</td></tr>
+            <tr><td class="r">Round 3</td><td class="p">9</td><td class="arrow">&rarr;</td><td class="p">10</td><td class="arrow">&rarr;</td><td class="p">11</td><td class="arrow">&rarr;</td><td class="p">12</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="row"><a class="btn ghost sm" href="draft.html">Open the draft board</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="enter">
+  <div class="wrap split">
+    <div class="intro">
+      <h2>Get in</h2>
+      <p>One form per team. Takes about a minute.</p>
+    </div>
+    <div class="enter-box">
+      <dl class="kv">
+        <dt>Entry fee</dt><dd>$25 per team, paid by Venmo to Hannah</dd>
+        <dt>Entry deadline</dt><dd id="deadline">To be announced</dd>
+        <dt>Draft</dt><dd id="draftDate">December 2026</dd>
+        <dt>You will need</dt><dd>Player name(s), a team name, a contact email, and 1 to 3 A-list celebrity names for the random pool</dd>
+      </dl>
+      <a class="btn" id="formBtn" href="#enter">Enter your team</a>
+      <p class="empty" id="formNote" style="margin:14px 0 0"></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="standings">
+  <div class="wrap split">
+    <div class="intro">
+      <h2>Standings</h2>
+      <p>Points update as Hannah verifies each prediction. Box office and Spotify Wrapped picks are scored at year end.</p>
+    </div>
+    <div id="standingsBody"></div>
+  </div>
+</section>
+
+<section class="block" id="picks">
+  <div class="wrap split">
+    <div class="intro">
+      <h2>Every pick</h2>
+      <p>All 2027 predictions, by category or by team.</p>
+    </div>
+    <div id="picksBody"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-800.png" alt="" width="72" height="72">
+    <div>
+      <p>Pop Culture Fantasy League, est. 2027. Scorekeeper: <span id="commish">Hannah</span>.</p>
+      <p id="contactLine"></p>
+    </div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
